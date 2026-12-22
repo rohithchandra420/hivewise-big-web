@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797962444014,
+  "timestamp": 1797965857750,
   "index": "/live/index.html",
   "assetGroups": [
     {
@@ -50,7 +50,7 @@
     "/live/assets/icons/icon-512.png": "018d97ceab68925d95555b0e2386f55fcf89a389",
     "/live/assets/icons/icon-maskable-512.png": "03b5172e80a2931e593ccbe6cfdb05d10bc41267",
     "/live/assets/leaflet/leaflet.css": "ec929f1100c6642ccc5c4272cf4cca12251a9a5d",
-    "/live/favicon.ico": "22f6a4a3bcaafafb0254e0f2fa4ceb89e505e8b2",
+    "/live/favicon.ico": "a62ee543877691c8d68bdad32acae4a6a48a5ce1",
     "/live/index.html": "849138bd828e05729a0f258c444d8b3ce78241a8",
     "/live/main.875e0aaa0fc42a7b.js": "068a9a9d353b8f3b9c52070fe42fbf2eab3c037a",
     "/live/manifest.webmanifest": "10c4f07097e1dfa5572023ba5724a18f5aa24036",
