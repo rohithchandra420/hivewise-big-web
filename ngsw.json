@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798486901875,
+  "timestamp": 1798873068862,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -18,11 +18,11 @@
         "/887.9e5627a6f7636b4f.js",
         "/favicon.ico",
         "/index.html",
-        "/main.c3e571833e35018b.js",
+        "/main.04e44cb918ccca12.js",
         "/manifest.webmanifest",
         "/polyfills.fea760806f7c4441.js",
         "/runtime.54618c6257e17563.js",
-        "/styles.c18614163a7a9124.css"
+        "/styles.b11d55e246ff78a1.css"
       ],
       "patterns": []
     },
@@ -98,12 +98,12 @@
     "/assets/wasm/index.js.map": "dc1f813581bdf15b4fecdf47c2c15c1c3d7c256f",
     "/assets/wasm/ngx-scanner-qrcode.wasm": "978853ce6d81d4f1ab477f29598260ff7065d1fc",
     "/favicon.ico": "a62ee543877691c8d68bdad32acae4a6a48a5ce1",
-    "/index.html": "3a4db286288093255897379474b43b3a27aedb68",
-    "/main.c3e571833e35018b.js": "ac3b3f5347cddc400bde1308f9804e60d37b4265",
+    "/index.html": "3096ad3bb829f56b3b0bdc8f1e6366ce392fd347",
+    "/main.04e44cb918ccca12.js": "941ece271fd035fbe01e8d511536473d838a5028",
     "/manifest.webmanifest": "5f67576a4de7f9580ae035f731379deaf71ac0eb",
     "/polyfills.fea760806f7c4441.js": "a0c36f8a5e66bfd24551325c4dd91dc5c7dd51c3",
     "/runtime.54618c6257e17563.js": "69908db3e9331fa1818bd03ffaa31ac1da687327",
-    "/styles.c18614163a7a9124.css": "7b317cc701488046200a49da32809eb83bcafb75"
+    "/styles.b11d55e246ff78a1.css": "5c9d48faec233de3b4bd91b4a6a8988ae3a5ea50"
   },
   "navigationUrls": [
     {
